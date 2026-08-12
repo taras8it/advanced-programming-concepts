@@ -1,0 +1,3 @@
+/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/tail-command/cmake-build-debug/CMakeFiles/tail_command.dir
+/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/tail-command/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/tail-command/cmake-build-debug/CMakeFiles/rebuild_cache.dir

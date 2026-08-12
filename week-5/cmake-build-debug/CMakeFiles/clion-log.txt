@@ -1,0 +1,4 @@
+"/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/ninja/mac/ninja" -G Ninja -S "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-5" -B "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-5/cmake-build-debug"
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-5/cmake-build-debug
