@@ -1,0 +1,361 @@
+## This file contains all the build statements describing the
+# compilation DAG.
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# 
+# Which is the root file.
+# =============================================================================
+
+# =============================================================================
+# Project: advanced_programming_concepts_1
+# Configurations: Debug
+# =============================================================================
+
+#############################################
+# Minimal version of Ninja required by this file
+
+ninja_required_version = 1.5
+
+
+#############################################
+# Set configuration variable for custom commands.
+
+CONFIGURATION = Debug
+# =============================================================================
+# Include auxiliary files.
+
+
+#############################################
+# Include rules file.
+
+include CMakeFiles/rules.ninja
+
+# =============================================================================
+
+#############################################
+# Logical path to working directory; prefix for absolute paths.
+
+cmake_ninja_workdir = /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/cmake-build-debug/
+
+#############################################
+# Utility command for edit_cache
+
+build CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" -E echo No\ interactive\ CMake\ dialog\ available.
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build edit_cache: phony CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" --regenerate-during-build -S"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2" -B"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build rebuild_cache: phony CMakeFiles/rebuild_cache.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for EXECUTABLE target assignment
+
+
+#############################################
+# Order-only phony target for assignment
+
+build cmake_object_order_depends_target_assignment: phony || cmake_object_order_depends_target_clogger
+
+build assignment/CMakeFiles/assignment.dir/main.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/main.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/main.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir
+
+build assignment/CMakeFiles/assignment.dir/src/clogger_adapter.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/clogger_adapter.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/clogger_adapter.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src
+
+build assignment/CMakeFiles/assignment.dir/src/decorators/decorator.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/decorators/decorator.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/decorators/decorator.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src/decorators
+
+build assignment/CMakeFiles/assignment.dir/src/decorators/runningtime_decorator.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/decorators/runningtime_decorator.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/decorators/runningtime_decorator.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src/decorators
+
+build assignment/CMakeFiles/assignment.dir/src/console_writer.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/console_writer.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/console_writer.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src
+
+build assignment/CMakeFiles/assignment.dir/src/file_writer_adapter.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/file_writer_adapter.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/file_writer_adapter.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src
+
+build assignment/CMakeFiles/assignment.dir/src/logger.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/logger.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/logger.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src
+
+build assignment/CMakeFiles/assignment.dir/src/multi_writer.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/multi_writer.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/multi_writer.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src
+
+build assignment/CMakeFiles/assignment.dir/src/stream_writer.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/stream_writer.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/stream_writer.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src
+
+build assignment/CMakeFiles/assignment.dir/src/decorators/timestamp_decorator.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/src/decorators/timestamp_decorator.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/src/decorators/timestamp_decorator.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir/src/decorators
+
+build assignment/CMakeFiles/assignment.dir/program.cpp.o: CXX_COMPILER__assignment_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/program.cpp || cmake_object_order_depends_target_assignment
+  DEP_FILE = assignment/CMakeFiles/assignment.dir/program.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -Wpedantic -Werror -fno-omit-frame-pointer -Og -g -fsanitize=address -std=c++20
+  INCLUDES = -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/include" -I"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/clib"
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  OBJECT_FILE_DIR = assignment/CMakeFiles/assignment.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target assignment
+
+
+#############################################
+# Link the executable assignment/assignment
+
+build assignment/assignment: CXX_EXECUTABLE_LINKER__assignment_Debug assignment/CMakeFiles/assignment.dir/main.cpp.o assignment/CMakeFiles/assignment.dir/src/clogger_adapter.cpp.o assignment/CMakeFiles/assignment.dir/src/decorators/decorator.cpp.o assignment/CMakeFiles/assignment.dir/src/decorators/runningtime_decorator.cpp.o assignment/CMakeFiles/assignment.dir/src/console_writer.cpp.o assignment/CMakeFiles/assignment.dir/src/file_writer_adapter.cpp.o assignment/CMakeFiles/assignment.dir/src/logger.cpp.o assignment/CMakeFiles/assignment.dir/src/multi_writer.cpp.o assignment/CMakeFiles/assignment.dir/src/stream_writer.cpp.o assignment/CMakeFiles/assignment.dir/src/decorators/timestamp_decorator.cpp.o assignment/CMakeFiles/assignment.dir/program.cpp.o | assignment/clib/libclogger.a || assignment/clib/libclogger.a
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk
+  LINK_FLAGS = -fsanitize=address
+  LINK_LIBRARIES = assignment/clib/libclogger.a
+  OBJECT_DIR = assignment/CMakeFiles/assignment.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = assignment/assignment
+  TARGET_PDB = assignment.dbg
+
+
+#############################################
+# Utility command for edit_cache
+
+build assignment/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" -E echo No\ interactive\ CMake\ dialog\ available.
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build assignment/edit_cache: phony assignment/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build assignment/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" --regenerate-during-build -S"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2" -B"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build assignment/rebuild_cache: phony assignment/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/CMakeLists.txt
+# =============================================================================
+
+
+#############################################
+# Utility command for edit_cache
+
+build assignment/src/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment/src" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" -E echo No\ interactive\ CMake\ dialog\ available.
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build assignment/src/edit_cache: phony assignment/src/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build assignment/src/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment/src" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" --regenerate-during-build -S"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2" -B"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build assignment/src/rebuild_cache: phony assignment/src/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/assignment/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for STATIC_LIBRARY target clogger
+
+
+#############################################
+# Order-only phony target for clogger
+
+build cmake_object_order_depends_target_clogger: phony || assignment/clib/CMakeFiles/clogger.dir
+
+build assignment/clib/CMakeFiles/clogger.dir/file_writer.cpp.o: CXX_COMPILER__clogger_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/clib/file_writer.cpp || cmake_object_order_depends_target_clogger
+  DEP_FILE = assignment/clib/CMakeFiles/clogger.dir/file_writer.cpp.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -pedantic -fno-omit-frame-pointer -std=c++17
+  OBJECT_DIR = assignment/clib/CMakeFiles/clogger.dir
+  OBJECT_FILE_DIR = assignment/clib/CMakeFiles/clogger.dir
+
+build assignment/clib/CMakeFiles/clogger.dir/logger.c.o: C_COMPILER__clogger_Debug /Users/oleksandr/Saxion/year$ 2/Advanced$ Programming$ Concepts/week-2/assignment/clib/logger.c || cmake_object_order_depends_target_clogger
+  DEP_FILE = assignment/clib/CMakeFiles/clogger.dir/logger.c.o.d
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk -Wall -Wextra -pedantic -fno-omit-frame-pointer
+  OBJECT_DIR = assignment/clib/CMakeFiles/clogger.dir
+  OBJECT_FILE_DIR = assignment/clib/CMakeFiles/clogger.dir
+
+
+# =============================================================================
+# Link build statements for STATIC_LIBRARY target clogger
+
+
+#############################################
+# Link the static library assignment/clib/libclogger.a
+
+build assignment/clib/libclogger.a: CXX_STATIC_LIBRARY_LINKER__clogger_Debug assignment/clib/CMakeFiles/clogger.dir/file_writer.cpp.o assignment/clib/CMakeFiles/clogger.dir/logger.c.o
+  ARCH_FLAGS = -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.3.sdk
+  LANGUAGE_COMPILE_FLAGS = -g
+  OBJECT_DIR = assignment/clib/CMakeFiles/clogger.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = assignment/clib/libclogger.a
+  TARGET_PDB = clogger.a.dbg
+
+
+#############################################
+# Utility command for edit_cache
+
+build assignment/clib/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment/clib" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" -E echo No\ interactive\ CMake\ dialog\ available.
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build assignment/clib/edit_cache: phony assignment/clib/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build assignment/clib/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd "/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment/clib" && "/Users/oleksandr/Library/Application Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/bin/cmake" --regenerate-during-build -S"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2" -B"/Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build assignment/clib/rebuild_cache: phony assignment/clib/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
+# Target aliases.
+
+build assignment: phony assignment/assignment
+
+build clogger: phony assignment/clib/libclogger.a
+
+build libclogger.a: phony assignment/clib/libclogger.a
+
+# =============================================================================
+# Folder targets.
+
+# =============================================================================
+
+#############################################
+# Folder: /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug
+
+build all: phony assignment/all
+
+# =============================================================================
+
+#############################################
+# Folder: /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment
+
+build assignment/all: phony assignment/assignment assignment/src/all assignment/clib/all
+
+# =============================================================================
+
+#############################################
+# Folder: /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment/clib
+
+build assignment/clib/all: phony assignment/clib/libclogger.a
+
+# =============================================================================
+
+#############################################
+# Folder: /Users/oleksandr/Saxion/year 2/Advanced Programming Concepts/week-2/cmake-build-debug/assignment/src
+
+build assignment/src/all: phony
+
+# =============================================================================
+# Built-in targets
+
+
+#############################################
+# Re-run CMake if any of its inputs changed.
+
+build build.ninja: RERUN_CMAKE | ../CMakeLists.txt ../assignment/CMakeLists.txt ../assignment/clib/CMakeLists.txt ../assignment/src/CMakeLists.txt /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeCInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeCXXInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeCommonLanguageInclude.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeGenericSystem.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeInitializeConfigs.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeLanguageInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeSystemSpecificInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeSystemSpecificInitialize.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/AppleClang-C.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/AppleClang-CXX.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/CMakeCommonCompilerMacros.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/Clang.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/GNU.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-AppleClang-C.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-AppleClang-CXX.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-Clang-C.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-Clang-CXX.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-Clang.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Darwin-Initialize.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Darwin.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.23.2/CMakeCCompiler.cmake CMakeFiles/3.23.2/CMakeCXXCompiler.cmake CMakeFiles/3.23.2/CMakeSystem.cmake
+  pool = console
+
+
+#############################################
+# A missing CMake input file is not an error.
+
+build ../CMakeLists.txt ../assignment/CMakeLists.txt ../assignment/clib/CMakeLists.txt ../assignment/src/CMakeLists.txt /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeCInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeCXXInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeCommonLanguageInclude.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeGenericSystem.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeInitializeConfigs.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeLanguageInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeSystemSpecificInformation.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/CMakeSystemSpecificInitialize.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/AppleClang-C.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/AppleClang-CXX.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/CMakeCommonCompilerMacros.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/Clang.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Compiler/GNU.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-AppleClang-C.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-AppleClang-CXX.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-Clang-C.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-Clang-CXX.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Apple-Clang.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Darwin-Initialize.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/Darwin.cmake /Users/oleksandr/Library/Application$ Support/JetBrains/Toolbox/apps/CLion/ch-0/222.3739.54/CLion.app/Contents/bin/cmake/mac/share/cmake-3.23/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.23.2/CMakeCCompiler.cmake CMakeFiles/3.23.2/CMakeCXXCompiler.cmake CMakeFiles/3.23.2/CMakeSystem.cmake: phony
+
+
+#############################################
+# Clean all the built files.
+
+build clean: CLEAN
+
+
+#############################################
+# Print all primary targets available.
+
+build help: HELP
+
+
+#############################################
+# Make the all target the default.
+
+default all
